@@ -28,6 +28,14 @@ I'm a developer who enjoys turning ideas into practical products. My work spans 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hoaipahm&theme=tokyonight&hide_border=true" />
 </p>
 
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hoaipahm/hoaipahm/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hoaipahm/hoaipahm/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/hoaipahm/hoaipahm/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Focus
 
 - Building useful and polished web experiences
