@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="132" viewBox="0 0 480 132" role="img" aria-labelledby="title desc">
+  <title id="title">Greenbew</title><desc id="desc">Personal journal and image vault built with JavaScript and Supabase</desc>
+  <rect x="1" y="1" width="478" height="130" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="5" height="130" rx="2" fill="#7ee787"/>
+  <circle cx="40" cy="42" r="18" fill="#173321"/><path d="M40 53V36m0 7c-8 0-11-5-11-10 7 0 11 3 11 10Zm0 4c0-7 4-11 11-11 0 7-4 11-11 11Z" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="48" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Greenbew</text>
+  <text x="28" y="91" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">JavaScript · Supabase</text>
+  <text x="438" y="48" fill="#58a6ff" font-family="Arial,sans-serif" font-size="13" text-anchor="end">VIEW PROJECT →</text>
+</svg>

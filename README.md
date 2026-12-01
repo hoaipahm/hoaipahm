@@ -6,10 +6,10 @@ I'm a developer who enjoys turning ideas into practical products. My work spans 
 
 ## Featured Projects
 
-[![OpsPulse](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=opspulse-vue&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/opspulse-vue)
-[![Greenbew](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=greenbew&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/greenbew)
-[![Oscilla Hz91](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=Oscilla.Hz91-&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/Oscilla.Hz91-)
-[![Stock Pipeline](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=stock-pipeline&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/stock-pipeline)
+<a href="https://github.com/hoaipahm/opspulse-vue"><img src="https://raw.githubusercontent.com/hoaipahm/hoaipahm/main/assets/project-opspulse.svg" alt="OpsPulse - Vue and TypeScript" width="49%" /></a>
+<a href="https://github.com/hoaipahm/greenbew"><img src="https://raw.githubusercontent.com/hoaipahm/hoaipahm/main/assets/project-greenbew.svg" alt="Greenbew - JavaScript and Supabase" width="49%" /></a>
+<a href="https://github.com/hoaipahm/Oscilla.Hz91-"><img src="https://raw.githubusercontent.com/hoaipahm/hoaipahm/main/assets/project-oscilla.svg" alt="Oscilla Hz91 - offline music player" width="49%" /></a>
+<a href="https://github.com/hoaipahm/stock-pipeline"><img src="https://raw.githubusercontent.com/hoaipahm/hoaipahm/main/assets/project-stock-pipeline.svg" alt="Stock Pipeline - Python" width="49%" /></a>
 
 ## Tech Stack
 

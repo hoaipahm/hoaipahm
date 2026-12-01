@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="132" viewBox="0 0 480 132" role="img" aria-labelledby="title desc">
+  <title id="title">Oscilla Hz91</title><desc id="desc">Offline music player with a CRT interface</desc>
+  <rect x="1" y="1" width="478" height="130" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="5" height="130" rx="2" fill="#d2a8ff"/>
+  <circle cx="40" cy="42" r="18" fill="#2b1f3a"/><path d="M26 43h5l4-9 5 18 5-18 4 18 4-9h5" fill="none" stroke="#d2a8ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="48" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="21" font-weight="700">Oscilla Hz91</text>
+  <text x="28" y="91" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Offline music player · JavaScript</text>
+  <text x="438" y="48" fill="#58a6ff" font-family="Arial,sans-serif" font-size="13" text-anchor="end">VIEW PROJECT →</text>
+</svg>
