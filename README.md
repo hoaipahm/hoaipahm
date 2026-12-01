@@ -1,16 +1,44 @@
-## Hi there 👋
+# <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif?1536351075" width="32" /> Hi, I'm Hoai
 
-<!--
-**hoaipahm/hoaipahm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=58A6FF&vCenter=true&width=700&lines=Software+developer+from+Ha+Noi%2C+Vietnam;Building+web+apps%2C+desktop+tools%2C+and+data+pipelines;Always+learning+and+shipping+something+new)](https://github.com/hoaipahm)
 
-Here are some ideas to get you started:
+I'm a developer who enjoys turning ideas into practical products. My work spans full-stack web applications, desktop software, automation, data systems, and experimental tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+[![OpsPulse](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=opspulse-vue&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/opspulse-vue)
+[![Greenbew](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=greenbew&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/greenbew)
+[![Oscilla Hz91](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=Oscilla.Hz91-&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/Oscilla.Hz91-)
+[![Stock Pipeline](https://github.com-readme-stats.vercel.app/api/pin/?username=hoaipahm&repo=stock-pipeline&theme=tokyonight&hide_border=true)](https://github.com/hoaipahm/stock-pipeline)
+
+## Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,vue,react,nodejs,python,rust,java,cs,html,css,tailwind,supabase,docker,aws,git,github,vscode&theme=dark&perline=9" />
+</p>
+
+## GitHub Activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hoaipahm&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoaipahm&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hoaipahm&theme=tokyonight&hide_border=true" />
+</p>
+
+## Focus
+
+- Building useful and polished web experiences
+- Exploring Rust, desktop applications, and system tools
+- Learning cloud infrastructure and automated data pipelines
+- Shipping experiments and improving continuously
+
+## Connect
+
+<a href="https://github.com/hoaipahm"><img src="https://img.shields.io/badge/GitHub-hoaipahm-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hoaipahm&style=for-the-badge&color=58A6FF" />
+</p>
